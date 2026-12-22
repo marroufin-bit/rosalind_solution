@@ -20,5 +20,6 @@ def permutation(test):
 
 
 print(math.factorial(number))
+
 for el in permutation(list_number):
     print(*el)
